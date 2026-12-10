@@ -7,6 +7,9 @@ The first course will focus on antimicrobial resistance (AMR) in bacteria: how r
 Using provided genomic data of bacteria, you will learn how to:
 
 > Run quality control on your data
+
 > Determine species and sequence type
+
 > Find AMR determinants using web-based tools
+
 > Interpret the results
