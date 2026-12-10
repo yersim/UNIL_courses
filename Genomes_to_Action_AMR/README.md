@@ -13,3 +13,5 @@ Using provided genomic data of bacteria, you will learn how to:
 > Find AMR determinants using web-based tools
 
 > Interpret the results
+
+The course followed the IMMense pipeline: https://gitlab.uzh.ch/appliedmicrobiologyresearch/immense
