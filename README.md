@@ -13,6 +13,19 @@ Acquire the key competencies needed to apply decision tree and random forest met
 - Run simple machine learning codes in Python or R
 - Be able to choose properly the hyper-parameters of the models
 
+## Genomes to Action: AMR in Bacteria
+
+> Overview
+
+The first course will focus on antimicrobial resistance (AMR) in bacteria: how resistance develops, why diagnosing resistance is important, and how it can be predicted from genomic data. Learn how we are tackling it at PDN / SIB, and discover the online tools that you can already use to get started.
+
+> Content
+- Run quality control on your data
+- Determine species and sequence type
+- Find AMR determinants using web-based tools
+
+Interpret the results
+
 ## Biodiversity bioinformatics: from large-scale phylogenomics to gene families and functions
 
 > Day 1
